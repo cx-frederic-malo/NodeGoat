@@ -6,7 +6,8 @@
   "main": "index.js",
   "devDependencies": {
     "lerna": "^3.20.2",
-    "husky": "^4.2.3"
+    "husky": "^4.2.3",
+    "ansi-styles": "6.2.2"
   },
   "scripts": {
     "all:cy:verify": "lerna run --parallel cy:verify",
